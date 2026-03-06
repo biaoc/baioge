@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#9c9a97">
+    <title>彪哥养花</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="tiger-avatar">
+                <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- 老虎头 -->
+                    <circle cx="50" cy="50" r="45" fill="#FFB347"/>
+                    <!-- 耳朵 -->
+                    <circle cx="25" cy="25" r="15" fill="#8B4513"/>
+                    <circle cx="75" cy="25" r="15" fill="#8B4513"/>
+                    <!-- 眼睛 -->
+                    <circle cx="40" cy="40" r="8" fill="white"/>
+                    <circle cx="60" cy="40" r="8" fill="white"/>
+                    <circle cx="40" cy="40" r="4" fill="black"/>
+                    <circle cx="60" cy="40" r="4" fill="black"/>
+                    <!-- 鼻子 -->
+                    <circle cx="50" cy="55" r="5" fill="#8B4513"/>
+                    <!-- 嘴巴 -->
+                    <path d="M40 65 Q50 75 60 65" stroke="#8B4513" stroke-width="3" fill="none"/>
+                    <!-- 胡须 -->
+                    <line x1="35" y1="60" x2="25" y2="58" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="35" y1="65" x2="25" y2="65" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="35" y1="70" x2="25" y2="72" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="60" x2="75" y2="58" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="65" x2="75" y2="65" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="70" x2="75" y2="72" stroke="#8B4513" stroke-width="1"/>
+                </svg>
+            </div>
+            <h1>彪哥养花</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="add-plant.html">添加花卉</a></li>
+                <li><a href="plants.html">花卉列表</a></li>
+                <li><a href="calendar.html">养护日历</a></li>
+                <li><a href="stats.html">数据统计</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>欢迎使用彪哥养花</h2>
+            <p>轻松记录和管理您的花草养护情况，让您的植物茁壮成长。</p>
+            <div class="home-features">
+                <div class="feature-card">
+                    <h3>添加花卉</h3>
+                    <p>记录您的植物信息，包括名称、类型、位置和浇水频率。</p>
+                    <a href="add-plant.html" class="btn">开始添加</a>
+                </div>
+                <div class="feature-card">
+                    <h3>花卉列表</h3>
+                    <p>查看所有植物的详细信息，包括养护状态和浇水记录。</p>
+                    <a href="plants.html" class="btn">查看列表</a>
+                </div>
+                <div class="feature-card">
+                    <h3>养护日历</h3>
+                    <p>查看每日浇水记录，了解植物的养护情况。</p>
+                    <a href="calendar.html" class="btn">查看日历</a>
+                </div>
+                <div class="feature-card">
+                    <h3>数据统计</h3>
+                    <p>了解您的养护习惯和植物生长情况。</p>
+                    <a href="stats.html" class="btn">查看统计</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 彪哥养花</p>
+    </footer>
+
+    <script src="common.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('service-worker.js')
+            .then(function(registration) {
+              console.log('Service Worker registered with scope:', registration.scope);
+            })
+            .catch(function(error) {
+              console.log('Service Worker registration failed:', error);
+            });
+        });
+      }
+    </script>
+</body>
+</html>

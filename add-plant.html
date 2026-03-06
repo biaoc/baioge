@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#9c9a97">
+    <title>添加花卉 - 彪哥养花</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="tiger-avatar">
+                <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- 老虎头 -->
+                    <circle cx="50" cy="50" r="45" fill="#FFB347"/>
+                    <!-- 耳朵 -->
+                    <circle cx="25" cy="25" r="15" fill="#8B4513"/>
+                    <circle cx="75" cy="25" r="15" fill="#8B4513"/>
+                    <!-- 眼睛 -->
+                    <circle cx="40" cy="40" r="8" fill="white"/>
+                    <circle cx="60" cy="40" r="8" fill="white"/>
+                    <circle cx="40" cy="40" r="4" fill="black"/>
+                    <circle cx="60" cy="40" r="4" fill="black"/>
+                    <!-- 鼻子 -->
+                    <circle cx="50" cy="55" r="5" fill="#8B4513"/>
+                    <!-- 嘴巴 -->
+                    <path d="M40 65 Q50 75 60 65" stroke="#8B4513" stroke-width="3" fill="none"/>
+                    <!-- 胡须 -->
+                    <line x1="35" y1="60" x2="25" y2="58" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="35" y1="65" x2="25" y2="65" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="35" y1="70" x2="25" y2="72" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="60" x2="75" y2="58" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="65" x2="75" y2="65" stroke="#8B4513" stroke-width="1"/>
+                    <line x1="65" y1="70" x2="75" y2="72" stroke="#8B4513" stroke-width="1"/>
+                </svg>
+            </div>
+            <h1>彪哥养花</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="add-plant.html">添加花卉</a></li>
+                <li><a href="plants.html">花卉列表</a></li>
+                <li><a href="calendar.html">养护日历</a></li>
+                <li><a href="stats.html">数据统计</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="add-plant">
+            <h2>添加花卉</h2>
+            <form id="plant-form">
+                <div class="form-group">
+                    <label for="plant-name">花卉名称</label>
+                    <input type="text" id="plant-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="plant-type">花卉类型</label>
+                    <select id="plant-type" name="type" required>
+                        <option value="">请选择类型</option>
+                        <option value="观叶植物">观叶植物</option>
+                        <option value="多肉植物">多肉植物</option>
+                        <option value="开花植物">开花植物</option>
+                        <option value="香草植物">香草植物</option>
+                        <option value="蕨类植物">蕨类植物</option>
+                        <option value="其他">其他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="plant-image">植物照片</label>
+                    <input type="file" id="plant-image" name="image" accept="image/*">
+                </div>
+                <div class="form-group">
+                    <label for="plant-location">放置位置</label>
+                    <input type="text" id="plant-location" name="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="water-frequency">浇水频率</label>
+                    <input type="text" id="water-frequency" name="waterFrequency" required>
+                </div>
+                <div class="form-group">
+                    <label for="last-watered">上次浇水</label>
+                    <input type="date" id="last-watered" name="lastWatered" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">备注</label>
+                    <textarea id="notes" name="notes"></textarea>
+                </div>
+                <button type="submit">添加花卉</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 彪哥养花</p>
+    </footer>
+
+    <script src="common.js"></script>
+    <script src="add-plant.js"></script>
+</body>
+</html>
